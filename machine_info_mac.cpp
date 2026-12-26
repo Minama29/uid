@@ -167,7 +167,8 @@ std::string machine_info_bios_manufacturer()
 
 std::string machine_info_bios_smbbversion()
 {
-  return machine_info_bios_version();
+  // The firmware version changes with macOS updates; it is reported in bios.version
+  return exc_value;
 }
 
 std::string machine_info_bios_serial()
